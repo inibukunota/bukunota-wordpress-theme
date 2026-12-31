@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.4/theme.json",
+	"version": 2,
+	"title": "Hitam Klasik (B&W)",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "paper", "color": "#f8f5ee", "name": "Kertas Akhbar" },
+				{ "slug": "surface", "color": "#ece8df", "name": "Kertas Sisipan" },
+				{ "slug": "ink", "color": "#121210", "name": "Dakwat Hitam" },
+				{ "slug": "ink-soft", "color": "#3a3834", "name": "Dakwat Lembut" },
+				{ "slug": "muted", "color": "#646058", "name": "Kelabu Tarikh" },
+				{ "slug": "rule", "color": "#c8c1b4", "name": "Garis Halus" },
+				{ "slug": "accent", "color": "#121210", "name": "Hitam Klasik" },
+				{ "slug": "white", "color": "#ffffff", "name": "Putih" }
+			]
+		}
+	}
+}

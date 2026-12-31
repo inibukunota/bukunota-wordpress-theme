@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.4/theme.json",
+	"version": 2,
+	"title": "Putih Bersih",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "paper", "color": "#ffffff", "name": "Putih Bersih" },
+				{ "slug": "surface", "color": "#f5f4f0", "name": "Kertas Sisipan" },
+				{ "slug": "ink", "color": "#171614", "name": "Dakwat Hitam" },
+				{ "slug": "ink-soft", "color": "#3d3a35", "name": "Dakwat Lembut" },
+				{ "slug": "muted", "color": "#666057", "name": "Kelabu Tarikh" },
+				{ "slug": "rule", "color": "#d4d1ca", "name": "Garis Halus" },
+				{ "slug": "accent", "color": "#8f1d1d", "name": "Merah Editorial" },
+				{ "slug": "white", "color": "#ffffff", "name": "Putih" }
+			]
+		}
+	}
+}

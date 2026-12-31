@@ -1,0 +1,68 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"bn-main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group bn-main">
+	<!-- wp:columns {"align":"wide","className":"bn-article-layout"} -->
+	<div class="wp-block-columns alignwide bn-article-layout">
+
+		<!-- wp:column {"width":"68%","className":"bn-article-main"} -->
+		<div class="wp-block-column bn-article-main" style="flex-basis:68%">
+			<!-- wp:post-terms {"term":"category","className":"bn-kicker"} /-->
+			<!-- wp:post-title {"level":1,"fontSize":"2xl"} /-->
+
+			<!-- wp:group {"className":"bn-entry-meta","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
+			<div class="wp-block-group bn-entry-meta">
+				<!-- wp:post-author-name {"isLink":false} /-->
+				<!-- wp:post-date {"fontSize":"xs"} /-->
+			</div>
+			<!-- /wp:group -->
+
+			<!-- wp:post-featured-image {"aspectRatio":"16/10","className":"bn-photo-frame"} /-->
+
+			<!-- wp:post-content {"className":"bn-entry-content","layout":{"type":"constrained"}} /-->
+
+			<!-- wp:group {"className":"bn-entry-tags","layout":{"type":"flex","flexWrap":"wrap"}} -->
+			<div class="wp-block-group bn-entry-tags">
+				<!-- wp:post-terms {"term":"post_tag","prefix":"Topik: "} /-->
+			</div>
+			<!-- /wp:group -->
+
+			<!-- wp:group {"className":"bn-post-nav","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap"}} -->
+			<div class="wp-block-group bn-post-nav">
+				<!-- wp:post-navigation-link {"type":"previous","label":"← Artikel Sebelumnya","showTitle":true} /-->
+				<!-- wp:post-navigation-link {"label":"Artikel Seterusnya →","showTitle":true} /-->
+			</div>
+			<!-- /wp:group -->
+
+			<!-- wp:comments {"className":"bn-comments"} -->
+			<div class="wp-block-comments bn-comments">
+				<!-- wp:comments-title /-->
+				<!-- wp:comment-template -->
+					<!-- wp:group {"className":"bn-comment-item","layout":{"type":"default"}} -->
+					<div class="wp-block-group bn-comment-item">
+						<!-- wp:comment-author-name /-->
+						<!-- wp:comment-date /-->
+						<!-- wp:comment-content /-->
+						<!-- wp:comment-reply-link /-->
+					</div>
+					<!-- /wp:group -->
+				<!-- /wp:comment-template -->
+				<!-- wp:comments-pagination /-->
+				<!-- wp:post-comments-form /-->
+			</div>
+			<!-- /wp:comments -->
+		</div>
+		<!-- /wp:column -->
+
+		<!-- wp:column {"width":"32%","className":"bn-article-sidebar"} -->
+		<div class="wp-block-column bn-article-sidebar" style="flex-basis:32%">
+			<!-- wp:template-part {"slug":"sidebar","tagName":"aside"} /-->
+		</div>
+		<!-- /wp:column -->
+
+	</div>
+	<!-- /wp:columns -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
