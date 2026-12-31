@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.4/theme.json",
+	"version": 2,
+	"title": "Hijau Nusantara",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "paper", "color": "#f8f5ee", "name": "Kertas Akhbar" },
+				{ "slug": "surface", "color": "#edf0ea", "name": "Kertas Sisipan" },
+				{ "slug": "ink", "color": "#161a18", "name": "Dakwat Hitam" },
+				{ "slug": "ink-soft", "color": "#39403c", "name": "Dakwat Lembut" },
+				{ "slug": "muted", "color": "#5d6560", "name": "Kelabu Tarikh" },
+				{ "slug": "rule", "color": "#c3cbc4", "name": "Garis Halus" },
+				{ "slug": "accent", "color": "#1b4d3e", "name": "Hijau Nusantara" },
+				{ "slug": "white", "color": "#ffffff", "name": "Putih" }
+			]
+		}
+	}
+}

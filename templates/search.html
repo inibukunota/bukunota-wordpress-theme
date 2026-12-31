@@ -1,0 +1,40 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"bn-main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group bn-main">
+	<!-- wp:group {"align":"wide","className":"bn-archive-header","layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide bn-archive-header">
+		<!-- wp:paragraph {"className":"bn-kicker","fontSize":"xs","fontFamily":"ui","textColor":"accent"} -->
+		<p class="bn-kicker has-accent-color has-text-color has-ui-font-family has-xs-font-size">Carian Arkib</p>
+		<!-- /wp:paragraph -->
+		<!-- wp:query-title {"type":"search","fontSize":"2xl"} /-->
+		<!-- wp:search {"label":"Cari artikel","showLabel":false,"placeholder":"Cari tajuk atau topik…","buttonText":"Cari","buttonPosition":"button-outside","className":"bn-search"} /-->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:query {"queryId":12,"query":{"perPage":9,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"align":"wide"} -->
+	<div class="wp-block-query alignwide">
+		<!-- wp:post-template {"className":"bn-archive-grid-3","layout":{"type":"grid","columnCount":3}} -->
+			<!-- wp:post-terms {"term":"category","className":"bn-kicker"} /-->
+			<!-- wp:post-title {"isLink":true,"level":2,"fontSize":"lg"} /-->
+			<!-- wp:post-excerpt {"excerptLength":20,"fontSize":"sm"} /-->
+			<!-- wp:post-date {"fontSize":"xs"} /-->
+		<!-- /wp:post-template -->
+
+		<!-- wp:query-pagination {"className":"bn-pagination","layout":{"type":"flex","justifyContent":"center"}} -->
+			<!-- wp:query-pagination-previous {"label":"← Sebelumnya"} /-->
+			<!-- wp:query-pagination-numbers /-->
+			<!-- wp:query-pagination-next {"label":"Seterusnya →"} /-->
+		<!-- /wp:query-pagination -->
+
+		<!-- wp:query-no-results -->
+			<!-- wp:paragraph -->
+			<p>Maaf, tiada artikel sepadan dengan carian anda. Sila cuba kata kunci lain.</p>
+			<!-- /wp:paragraph -->
+		<!-- /wp:query-no-results -->
+	</div>
+	<!-- /wp:query -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

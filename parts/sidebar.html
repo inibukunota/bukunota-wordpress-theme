@@ -1,0 +1,31 @@
+<!-- wp:group {"className":"bn-sidebar","layout":{"type":"default"}} -->
+<div class="wp-block-group bn-sidebar">
+
+	<!-- wp:group {"className":"bn-sidebar-box","backgroundColor":"surface","layout":{"type":"default"}} -->
+	<div class="wp-block-group bn-sidebar-box has-surface-background-color has-background">
+		<!-- wp:paragraph {"className":"bn-kicker","fontSize":"xs","fontFamily":"ui","textColor":"accent"} -->
+		<p class="bn-kicker has-accent-color has-text-color has-ui-font-family has-xs-font-size">Cari Arkib</p>
+		<!-- /wp:paragraph -->
+		<!-- wp:search {"label":"Cari artikel","showLabel":false,"placeholder":"Cari tajuk atau topik…","buttonText":"Cari","buttonPosition":"button-outside","className":"bn-search"} /-->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"className":"bn-sidebar-list-wrap","layout":{"type":"default"}} -->
+	<div class="wp-block-group bn-sidebar-list-wrap">
+		<!-- wp:paragraph {"className":"bn-section-kicker","fontSize":"xs","fontFamily":"ui","textColor":"accent"} -->
+		<p class="bn-section-kicker has-accent-color has-text-color has-ui-font-family has-xs-font-size">Bacaan Seterusnya</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:query {"queryId":9,"query":{"perPage":5,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false}} -->
+		<div class="wp-block-query">
+			<!-- wp:post-template {"className":"bn-sidebar-posts"} -->
+				<!-- wp:post-title {"isLink":true,"level":3,"fontSize":"md"} /-->
+				<!-- wp:post-date {"fontSize":"xs"} /-->
+			<!-- /wp:post-template -->
+		</div>
+		<!-- /wp:query -->
+	</div>
+	<!-- /wp:group -->
+
+</div>
+<!-- /wp:group -->

@@ -1,0 +1,158 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"bn-main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group bn-main">
+
+	<!-- wp:columns {"align":"wide","className":"bn-frontpage-grid"} -->
+	<div class="wp-block-columns alignwide bn-frontpage-grid">
+
+		<!-- LEFT COLUMN: TERKINI / BRIEFS (posts 2-5) -->
+		<!-- wp:column {"width":"24%","className":"bn-col-briefs"} -->
+		<div class="wp-block-column bn-col-briefs" style="flex-basis:24%">
+			<!-- wp:group {"className":"bn-section-bar","layout":{"type":"flex","justifyContent":"space-between"}} -->
+			<div class="wp-block-group bn-section-bar">
+				<!-- wp:paragraph {"className":"bn-kicker","fontSize":"xs","fontFamily":"ui","textColor":"accent"} -->
+				<p class="bn-kicker has-accent-color has-text-color has-ui-font-family has-xs-font-size">Terkini · Ringkas</p>
+				<!-- /wp:paragraph -->
+				<!-- wp:paragraph {"fontSize":"xs","fontFamily":"ui","textColor":"muted"} -->
+				<p class="has-muted-color has-text-color has-ui-font-family has-xs-font-size">Muka 1</p>
+				<!-- /wp:paragraph -->
+			</div>
+			<!-- /wp:group -->
+
+			<!-- wp:query {"queryId":2,"query":{"perPage":4,"pages":0,"offset":1,"postType":"post","order":"desc","orderBy":"date","inherit":false}} -->
+			<div class="wp-block-query">
+				<!-- wp:post-template {"className":"bn-brief-list"} -->
+					<!-- wp:post-terms {"term":"category","className":"bn-kicker"} /-->
+					<!-- wp:post-title {"isLink":true,"level":3,"fontSize":"md"} /-->
+					<!-- wp:post-excerpt {"excerptLength":18,"fontSize":"sm"} /-->
+					<!-- wp:post-date {"fontSize":"xs"} /-->
+				<!-- /wp:post-template -->
+			</div>
+			<!-- /wp:query -->
+		</div>
+		<!-- /wp:column -->
+
+		<!-- CENTER COLUMN: LEAD STORY (post 1) -->
+		<!-- wp:column {"width":"50%","className":"bn-col-lead"} -->
+		<div class="wp-block-column bn-col-lead" style="flex-basis:50%">
+			<!-- wp:query {"queryId":1,"query":{"perPage":1,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","sticky":"","inherit":false}} -->
+			<div class="wp-block-query">
+				<!-- wp:post-template {"className":"bn-lead-post"} -->
+					<!-- wp:group {"className":"bn-lead-meta-top","layout":{"type":"flex","justifyContent":"space-between"}} -->
+					<div class="wp-block-group bn-lead-meta-top">
+						<!-- wp:post-terms {"term":"category","className":"bn-kicker"} /-->
+						<!-- wp:post-date {"fontSize":"xs"} /-->
+					</div>
+					<!-- /wp:group -->
+					<!-- wp:post-title {"isLink":true,"level":2,"fontSize":"2xl"} /-->
+					<!-- wp:post-excerpt {"excerptLength":32,"fontSize":"md"} /-->
+					<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10","className":"bn-photo-frame"} /-->
+					<!-- wp:group {"className":"bn-lead-byline","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
+					<div class="wp-block-group bn-lead-byline">
+						<!-- wp:post-author-name {"isLink":false} /-->
+						<!-- wp:post-date {"fontSize":"xs"} /-->
+					</div>
+					<!-- /wp:group -->
+				<!-- /wp:post-template -->
+			</div>
+			<!-- /wp:query -->
+		</div>
+		<!-- /wp:column -->
+
+		<!-- RIGHT COLUMN: PILIHAN & ULASAN (posts 6-8) -->
+		<!-- wp:column {"width":"26%","className":"bn-col-reviews"} -->
+		<div class="wp-block-column bn-col-reviews" style="flex-basis:26%">
+			<!-- wp:group {"className":"bn-section-bar","layout":{"type":"flex","justifyContent":"space-between"}} -->
+			<div class="wp-block-group bn-section-bar">
+				<!-- wp:paragraph {"className":"bn-kicker","fontSize":"xs","fontFamily":"ui","textColor":"accent"} -->
+				<p class="bn-kicker has-accent-color has-text-color has-ui-font-family has-xs-font-size">Pilihan &amp; Ulasan</p>
+				<!-- /wp:paragraph -->
+				<!-- wp:paragraph {"fontSize":"xs","fontFamily":"ui","textColor":"muted"} -->
+				<p class="has-muted-color has-text-color has-ui-font-family has-xs-font-size">Seterusnya</p>
+				<!-- /wp:paragraph -->
+			</div>
+			<!-- /wp:group -->
+
+			<!-- wp:query {"queryId":3,"query":{"perPage":1,"pages":0,"offset":5,"postType":"post","order":"desc","orderBy":"date","inherit":false}} -->
+			<div class="wp-block-query">
+				<!-- wp:post-template {"className":"bn-review-lead"} -->
+					<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10","className":"bn-photo-frame"} /-->
+					<!-- wp:post-terms {"term":"category","className":"bn-kicker"} /-->
+					<!-- wp:post-title {"isLink":true,"level":3,"fontSize":"lg"} /-->
+					<!-- wp:post-excerpt {"excerptLength":18,"fontSize":"sm"} /-->
+				<!-- /wp:post-template -->
+			</div>
+			<!-- /wp:query -->
+
+			<!-- wp:query {"queryId":4,"query":{"perPage":2,"pages":0,"offset":6,"postType":"post","order":"desc","orderBy":"date","inherit":false}} -->
+			<div class="wp-block-query">
+				<!-- wp:post-template {"className":"bn-brief-list bn-brief-list-bordered-top"} -->
+					<!-- wp:post-terms {"term":"category","className":"bn-kicker"} /-->
+					<!-- wp:post-title {"isLink":true,"level":3,"fontSize":"md"} /-->
+					<!-- wp:post-date {"fontSize":"xs"} /-->
+				<!-- /wp:post-template -->
+			</div>
+			<!-- /wp:query -->
+		</div>
+		<!-- /wp:column -->
+
+	</div>
+	<!-- /wp:columns -->
+
+	<!-- SISIPAN KHAS (EVERGREEN SUPPLEMENT BOX) -->
+	<!-- wp:group {"align":"wide","backgroundColor":"surface","className":"bn-sisipan-band","layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide bn-sisipan-band has-surface-background-color has-background">
+		<!-- wp:group {"className":"bn-sisipan-header","layout":{"type":"default"}} -->
+		<div class="wp-block-group bn-sisipan-header">
+			<!-- wp:paragraph {"className":"bn-kicker","fontSize":"xs","fontFamily":"ui","textColor":"accent"} -->
+			<p class="bn-kicker has-accent-color has-text-color has-ui-font-family has-xs-font-size">Sisipan Khas · Arkib Evergreen</p>
+			<!-- /wp:paragraph -->
+			<!-- wp:heading {"level":2,"fontSize":"xl"} -->
+			<h2 class="wp-block-heading has-xl-font-size">Panduan &amp; Pilihan Pengarang</h2>
+			<!-- /wp:heading -->
+		</div>
+		<!-- /wp:group -->
+
+		<!-- wp:query {"queryId":5,"query":{"perPage":3,"pages":0,"offset":8,"postType":"post","order":"desc","orderBy":"date","inherit":false}} -->
+		<div class="wp-block-query">
+			<!-- wp:post-template {"className":"bn-sisipan-grid","layout":{"type":"grid","columnCount":3}} -->
+				<!-- wp:post-terms {"term":"category","className":"bn-kicker"} /-->
+				<!-- wp:post-title {"isLink":true,"level":3,"fontSize":"lg"} /-->
+				<!-- wp:post-excerpt {"excerptLength":20,"fontSize":"sm"} /-->
+			<!-- /wp:post-template -->
+		</div>
+		<!-- /wp:query -->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- LOWER 4-COLUMN ARCHIVE ROW -->
+	<!-- wp:group {"align":"wide","className":"bn-lower-section","layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide bn-lower-section">
+		<!-- wp:group {"className":"bn-section-bar","layout":{"type":"flex","justifyContent":"space-between"}} -->
+		<div class="wp-block-group bn-section-bar">
+			<!-- wp:paragraph {"className":"bn-kicker","fontSize":"xs","fontFamily":"ui","textColor":"accent"} -->
+			<p class="bn-kicker has-accent-color has-text-color has-ui-font-family has-xs-font-size">Lebih Banyak Di BukuNota</p>
+			<!-- /wp:paragraph -->
+			<!-- wp:paragraph {"fontSize":"xs","fontFamily":"ui","textColor":"muted"} -->
+			<p class="has-muted-color has-text-color has-ui-font-family has-xs-font-size">Arkib Terkini</p>
+			<!-- /wp:paragraph -->
+		</div>
+		<!-- /wp:group -->
+
+		<!-- wp:query {"queryId":6,"query":{"perPage":4,"pages":0,"offset":11,"postType":"post","order":"desc","orderBy":"date","inherit":false}} -->
+		<div class="wp-block-query">
+			<!-- wp:post-template {"className":"bn-archive-grid-4","layout":{"type":"grid","columnCount":4}} -->
+				<!-- wp:post-terms {"term":"category","className":"bn-kicker"} /-->
+				<!-- wp:post-title {"isLink":true,"level":3,"fontSize":"md"} /-->
+				<!-- wp:post-date {"fontSize":"xs"} /-->
+			<!-- /wp:post-template -->
+		</div>
+		<!-- /wp:query -->
+	</div>
+	<!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
